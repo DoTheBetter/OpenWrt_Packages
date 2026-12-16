@@ -14,8 +14,8 @@
 |[luci-app-partexp](https://github.com/sirpdboy/luci-app-partexp)|main|sirpdboy|分区管理|multi|20261030|luci-app-partexp|
 |[luci-app-taskplan](https://github.com/sirpdboy/luci-app-taskplan)|main|sirpdboy|计划任务|multi|20260312|luci-app-taskplan|
 |[luci-app-timecontrol](https://github.com/sirpdboy/luci-app-timecontrol)|main|sirpdboy|上网时间控制|multi|20260606|luci-app-timecontrol|
-|[luci-app-adguardhome](https://github.com/kenzok78/luci-app-adguardhome)|main|kenzok78|adguardhome|single|20260611||
-|[luci-app-fileassistant](https://github.com/kenzok8/small-package)|main|kenzok8|文件管理fileassistant|multi|20261215|luci-app-fileassistant|
+|[luci-app-adguardhome](https://github.com/kenzok78/luci-app-adguardhome)|main|kenzok78|adguardhome|single|20261215||
+|[luci-app-fileassistant](https://github.com/kenzok8/small-package)|main|kenzok8|文件管理fileassistant|multi|20261216|luci-app-fileassistant|
 |[luci-app-smartdns](https://github.com/pymumu/luci-app-smartdns)|master|pymumu|smartdns luci 界面|single|20261102||
 |[smartdns](https://github.com/pymumu/openwrt-smartdns)|master|pymumu|smartdns|single|20261122||
 |[luci-app-lucky](https://github.com/gdy666/luci-app-lucky)|main|gdy666|lucky 插件|multi|20261213||
