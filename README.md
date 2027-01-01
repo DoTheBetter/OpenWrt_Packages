@@ -10,7 +10,7 @@
 |[golang](https://github.com/sbwml/packages_lang_golang)|26.x|sbwml|golang(geodata、xray 等依赖高版本 go)|single|20261212||
 |[luci-theme-argon](https://github.com/jerrykuku/luci-theme-argon)|master|jerrykuku|argon 主题|single|20261223||
 |[luci-app-argon-config](https://github.com/jerrykuku/luci-app-argon-config)|master|jerrykuku|argon 主题配置插件|single|20261022||
-|[luci-app-netwizard](https://github.com/sirpdboy/luci-app-netwizard)|main|sirpdboy|设置向导|multi|20260312|luci-app-netwizard|
+|[luci-app-netwizard](https://github.com/sirpdboy/luci-app-netwizard)|main|sirpdboy|设置向导|multi|20270101|luci-app-netwizard|
 |[luci-app-partexp](https://github.com/sirpdboy/luci-app-partexp)|main|sirpdboy|分区管理|multi|20261030|luci-app-partexp|
 |[luci-app-taskplan](https://github.com/sirpdboy/luci-app-taskplan)|main|sirpdboy|计划任务|multi|20260312|luci-app-taskplan|
 |[luci-app-timecontrol](https://github.com/sirpdboy/luci-app-timecontrol)|main|sirpdboy|上网时间控制|multi|20270101|luci-app-timecontrol|
